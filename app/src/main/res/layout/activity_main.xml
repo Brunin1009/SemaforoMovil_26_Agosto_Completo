@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="16dp">
+
+    <!-- Contenedor horizontal para los dos semáforos -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <!-- Semáforo 1 -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/circleRed"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circulo"
+                android:layout_marginBottom="16dp" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/circleYellow"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circulo"
+                android:layout_marginBottom="16dp" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/circleGreen"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circulo"
+                android:layout_marginBottom="32dp" />
+        </LinearLayout>
+
+        <!-- Semáforo 2 -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/circleRed2"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circulo"
+                android:layout_marginBottom="16dp" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/circleYellow2"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circulo"
+                android:layout_marginBottom="16dp" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/circleGreen2"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circulo"
+                android:layout_marginBottom="32dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Botón debajo, centrado -->
+    <Button
+        android:id="@+id/btnStartStop"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Iniciar Semáforo"
+        android:layout_marginTop="32dp"
+        android:layout_gravity="center_horizontal" />
+</LinearLayout>
